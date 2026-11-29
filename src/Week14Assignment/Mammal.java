@@ -41,5 +41,10 @@ public class Mammal extends Animal {
 		// TODO Auto-generated method stub
 		
 	}
+	/*  
+	 * 
+	 * Mammal class, may have new methods, such as jump(),
+		run(), fly(), crawl(), or swim(), depending on the subclass, and maybe some instance
+		variables.*/
 
 }
