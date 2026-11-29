@@ -1,5 +1,14 @@
 package Week14Assignment;
-
+/**
+ * File Name: Animal.java
+ * Author: @author Crispina Muriel
+ * Course: COMPB11 - 73478
+ * Date: November 29, 2026
+ * Description: Java program named Animal.java that defines the
+ * abstract Animal class and establishes common characteristics
+ * and behaviors for all animal subclasses.
+ *
+ */
 public abstract class Animal {
 
 	/* The Animal top class contains a few abstract methods, for example:
