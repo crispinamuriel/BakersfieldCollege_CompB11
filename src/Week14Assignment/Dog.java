@@ -49,17 +49,17 @@ public class Dog extends Mammal{
 		
 	}
 
-//	@Override
-//	public void getStatus() {
-//		// TODO Auto-generated method stub
-//		
-//	}
-//
-//	@Override
-//	public void setStatus() {
-//		// TODO Auto-generated method stub
-//		
-//	}
+	@Override
+	public void getStatus() {
+		System.out.println("The dog's status is: " + getStatus());
+		
+	}
+
+	@Override
+	public void setStatus() {
+		// TODO Auto-generated method stub
+		
+	}
 
 }
 /* These bottom level classes, such as Dog, will have to implement the methods (overriding

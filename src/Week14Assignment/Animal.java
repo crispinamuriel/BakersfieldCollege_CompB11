@@ -11,19 +11,19 @@ package Week14Assignment;
  */
 public abstract class Animal {
 
-	private String name; 
-	private int age;
-	private int weight;
-	private String status;
-	private String petName;
-	private String color;
+	protected String name; 
+	protected int age;
+	protected int weight;
+	protected String status;
+	protected String petName;
+	protected String color;
 	
 	public abstract void move();
 	public abstract void eat();
 	public abstract void sleep();
 	public abstract void makeSound();
 	public abstract void getStatus();
-	public abstract void setStatus();
+	public abstract String setStatus();
 	
 	/**
 	 * Method setName() - sets the name of the animal
@@ -61,5 +61,9 @@ public abstract class Animal {
 	public void setColor(String color) {
 		this.color = color;
 	}
+	public void setStatus(String status) {
+		this.status = status;
+	}
+
 
 }
