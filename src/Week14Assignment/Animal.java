@@ -28,6 +28,11 @@ public abstract class Animal {
 	public abstract void getStatus();
 	public abstract void setStatus();
 	
+	/**
+	 * Method setName() - sets the name of the animal
+	 *
+	 * @param newName the new name of the animal
+	 */
 	public void setName(String newName) {
 		name = newName;
 	}
