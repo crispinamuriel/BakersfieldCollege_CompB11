@@ -8,58 +8,58 @@ public class Dog extends Mammal{
 
 	@Override
 	public void run() {
-		// TODO Auto-generated method stub
+		System.out.println("The dog runs.");
 		
 	}
 
 
 	@Override
 	public void crawl() {
-		// TODO Auto-generated method stub
+		System.out.println("The dog crawls.");
 		
 	}
 
 	@Override
 	public void swim() {
-		// TODO Auto-generated method stub
+		System.out.println("The dog swims.");
 		
 	}
 
 	@Override
 	public void move() {
-		// TODO Auto-generated method stub
+		System.out.println("The dog moves.");
 		
 	}
 
 	@Override
 	public void eat() {
-		// TODO Auto-generated method stub
+		System.out.println("The dog eats.");
 		
 	}
 
 	@Override
 	public void sleep() {
-		// TODO Auto-generated method stub
+		System.out.println("The dog sleeps.");
 		
 	}
 
 	@Override
 	public void makeSound() {
-		// TODO Auto-generated method stub
+		System.out.println("Woof.");
 		
 	}
 
-	@Override
-	public void getStatus() {
-		// TODO Auto-generated method stub
-		
-	}
-
-	@Override
-	public void setStatus() {
-		// TODO Auto-generated method stub
-		
-	}
+//	@Override
+//	public void getStatus() {
+//		// TODO Auto-generated method stub
+//		
+//	}
+//
+//	@Override
+//	public void setStatus() {
+//		// TODO Auto-generated method stub
+//		
+//	}
 
 }
 /* These bottom level classes, such as Dog, will have to implement the methods (overriding
