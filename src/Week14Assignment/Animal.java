@@ -18,6 +18,14 @@ public abstract class Animal {
 	private String petName;
 	private String color;
 	
+	public Animal(String name, int age, int weight, String status, String petName, String color) {
+		this.name = name;
+		this.weight = weight;
+		this.status = status;
+		this.petName = petName;
+		this.color = color;
+	}
+	
 	public abstract void move();
 	public abstract void eat();
 	public abstract void sleep();
