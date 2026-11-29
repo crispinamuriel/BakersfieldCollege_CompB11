@@ -50,14 +50,13 @@ public class Dog extends Mammal{
 	}
 
 	@Override
-	public void getStatus() {
-		System.out.println("The dog's status is: " + getStatus());
-		
+	public String getStatus() {
+		return this.status;
 	}
 
 	@Override
-	public void setStatus() {
-		// TODO Auto-generated method stub
+	public void setStatus(String status) {
+		this.status = status;
 		
 	}
 

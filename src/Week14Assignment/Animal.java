@@ -23,7 +23,7 @@ public abstract class Animal {
 	public abstract void sleep();
 	public abstract void makeSound();
 	public abstract String getStatus();
-	public abstract void setStatus();
+	public abstract void setStatus(String status);
 	
 	/**
 	 * Method setName() - sets the name of the animal
@@ -61,9 +61,5 @@ public abstract class Animal {
 	public void setColor(String color) {
 		this.color = color;
 	}
-	public void setStatus(String status) {
-		this.status = status;
-	}
-
 
 }
