@@ -6,7 +6,10 @@ public abstract class Mammal extends Animal {
 		// TODO Auto-generated constructor stub
 	}
 
-	
+	public abstract void run();
+	public abstract void fly();
+	public abstract void crawl();
+	public abstract void swim();
 	/*  
 	 * 
 	 * Mammal class, may have new methods, such as jump(),
