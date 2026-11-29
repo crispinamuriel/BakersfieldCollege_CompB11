@@ -22,8 +22,8 @@ public abstract class Animal {
 	public abstract void eat();
 	public abstract void sleep();
 	public abstract void makeSound();
-	public abstract void getStatus();
-	public abstract String setStatus();
+	public abstract String getStatus();
+	public abstract void setStatus();
 	
 	/**
 	 * Method setName() - sets the name of the animal
