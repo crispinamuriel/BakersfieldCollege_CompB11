@@ -4,6 +4,14 @@ public class Animal {
 
 	public Animal() {
 		// TODO Auto-generated constructor stub
+		/* The Animal top class contains a few abstract methods, for example:
+			- move(),
+			- eat(),
+			- sleep(),
+			- makeSound(),
+			- getStatus(), and
+			- setStatus().
+		*/
 	}
 
 }
