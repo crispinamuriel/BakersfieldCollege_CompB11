@@ -7,7 +7,7 @@ public abstract class Mammal extends Animal {
 	}
 
 	public abstract void run();
-	public abstract void fly();
+	public abstract void fly(); // bats can fly
 	public abstract void crawl();
 	public abstract void swim();
 	/*  
