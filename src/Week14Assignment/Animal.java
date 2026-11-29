@@ -11,6 +11,11 @@ public abstract class Animal {
 	- setStatus().
 */
 	public abstract void move();
+	public abstract void eat();
+	public abstract void sleep();
+	public abstract void makeSound();
+	public abstract void getStatus();
+	public abstract void setStatus();
 
 }
 
