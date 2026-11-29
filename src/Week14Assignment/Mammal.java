@@ -2,8 +2,8 @@ package Week14Assignment;
 
 public abstract class Mammal extends Animal {
 
-	public Mammal() {
-		// TODO Auto-generated constructor stub
+	public Mammal(String name, int age, int weight, String status, String petName, String color) {
+		super(name, age, weight, status, petName, color);
 	}
 
 	public abstract void run();
