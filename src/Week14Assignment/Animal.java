@@ -1,6 +1,6 @@
 package Week14Assignment;
 
-public class Animal {
+public abstract class Animal {
 
 	public Animal() {
 		// TODO Auto-generated constructor stub
@@ -12,6 +12,9 @@ public class Animal {
 			- getStatus(), and
 			- setStatus().
 		*/
+	}
+	public void move() {
+		
 	}
 
 }
