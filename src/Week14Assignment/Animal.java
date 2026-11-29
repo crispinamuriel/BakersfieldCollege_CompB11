@@ -10,12 +10,22 @@ public abstract class Animal {
 	- getStatus(), and
 	- setStatus().
 */
+	private String name; // added to top level because every animal has a name!
+	
 	public abstract void move();
 	public abstract void eat();
 	public abstract void sleep();
 	public abstract void makeSound();
 	public abstract void getStatus();
 	public abstract void setStatus();
+	
+	public void setName(String newName) {
+		name = newName;
+	}
+	
+	public void displayName() {
+		System.out.println("Name: " + name);
+	}
 
 }
 
