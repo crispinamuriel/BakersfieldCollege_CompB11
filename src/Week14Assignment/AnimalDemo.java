@@ -1,17 +1,9 @@
 package Week14Assignment;
 
-import Week13.Circle;
-import Week13.Shape;
-import Week13.Square;
-
 public class AnimalDemo {
 
 	public static void main(String[] args) {
-
-//		shape1.displayName();
-//		shape1.displayArea();
-//		System.out.print(shape1.toString()); // 4f023edb hash code // override
-//		
+		
 //		Circle shape2 = new Circle(10);
 //		shape2.setRadius(10);
 //		shape2.displayName();
