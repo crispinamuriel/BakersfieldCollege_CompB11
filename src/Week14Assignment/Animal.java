@@ -20,6 +20,11 @@ public abstract class Animal {
 	- setStatus().
 */
 	private String name; // added to top level because every animal has a name!
+	private int age;
+	private int weight;
+	private String status;
+	private String petName;
+	private String color;
 	
 	public abstract void move();
 	public abstract void eat();
