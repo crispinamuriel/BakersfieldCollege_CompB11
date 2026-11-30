@@ -3,11 +3,10 @@ package Week14Assignment;
 public class AnimalDemo {
 
 	public static void main(String[] args) {
-		
-//		Circle shape2 = new Circle(10);
-//		shape2.setRadius(10);
-//		shape2.displayName();
-//		shape2.displayArea();
+		Cat cat1 = new Cat("Cat", 4, 6, "Sleeping", "Fluffy", "Orange");
+        Cat cat2 = new Cat("Cat", 2, 3, "Eating", "Midnight", "Black");
+        cat1.crawl();
+        cat2.eat();
 //
 ////		Shape shape3 = new Shape(); // this is an abstract so it cannot be instantiated
 //		Shape shape3 = new Square(10);
