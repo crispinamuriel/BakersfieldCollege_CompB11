@@ -45,7 +45,7 @@ public class Parrot extends Bird {
 
 	@Override
 	public void makeSound() {
-		System.out.println("Squeak.");
+		System.out.println("Squak! Polly want a cracker!");
 		
 	}
 
@@ -68,7 +68,7 @@ public class Parrot extends Bird {
 
 	@Override
 	public void swim() {
-		System.out.println("The parrot swims.");
+		System.out.println("The parrot swims poorly.");
 		
 	}
 }
