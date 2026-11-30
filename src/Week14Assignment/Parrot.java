@@ -1,5 +1,15 @@
 package Week14Assignment;
 
+/**
+ * File Name: Parrot.java
+ * Author: @author Crispina Muriel
+ * Course: COMPB11 - 73478
+ * Date: November 29, 2026
+ * Description: Java program named Parrot.java that defines the
+ * Parrot class, extends the Bird class, and implements inherited
+ * abstract methods.
+ *
+ */
 public class Parrot extends Bird {
 
 	public Parrot(String name, int age, int weight, String status, String petName, String color) {
