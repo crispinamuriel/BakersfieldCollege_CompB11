@@ -7,14 +7,10 @@ public class AnimalDemo {
         Cat cat2 = new Cat("Cat", 2, 3, "Eating", "Midnight", "Black");
         cat1.crawl();
         cat2.eat();
-//
-////		Shape shape3 = new Shape(); // this is an abstract so it cannot be instantiated
-//		Shape shape3 = new Square(10);
-//		((Square) shape3).setSide(15); // down casting of the shape to a square
-//		shape3.displayName();
-//		shape3.displayArea();
-		
-		// down casting // shape => square
+        
+        Dog dog1 = new Dog("Dog", 1, 3, "Running", "Buddy", "Tan");
+        System.out.println(dog1.getStatus());
+        dog1.crawl();
 
 	}
 
