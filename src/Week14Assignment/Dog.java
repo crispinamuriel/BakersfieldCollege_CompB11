@@ -2,8 +2,14 @@ package Week14Assignment;
 
 public class Dog extends Mammal{
 
-	public Dog() {
-		// TODO Auto-generated constructor stub
+	public Dog(String name, int age, int weight, String status, String petName, String color) {
+		this.name = name; 
+		this.age = age;
+		this.weight = weight;
+		this.status = status;
+		this.petName = petName;
+		this.color = color;
+		
 	}
 
 	@Override
