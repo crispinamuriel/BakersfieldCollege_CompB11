@@ -7,9 +7,7 @@ package Week14Assignment;
  * Date: November 29, 2026
  * Description: Java program named Mammal.java that defines the
  * abstract Mammal class, extends the Animal class, and declares
- * additional abstract methods for running, crawling, and swimming
- * that must be implemented by its concrete subclasses.
- *
+ * additional abstract methods.
  */
 
 public abstract class Mammal extends Animal {
