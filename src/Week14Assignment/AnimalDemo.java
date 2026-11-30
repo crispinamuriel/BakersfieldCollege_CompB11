@@ -1,4 +1,13 @@
 package Week14Assignment;
+/**
+ * File Name: AnimalDemo.java
+ * Author: @author Crispina Muriel
+ * Course: COMPB11 - 73478
+ * Date: November 29, 2026
+ * Description: Java program named AnimalDemo.java that contains
+ * the main() method and demonstrates the functionality of the
+ * Cat, Dog, Parrot, and Turtle classes.
+ */
 
 public class AnimalDemo {
 
