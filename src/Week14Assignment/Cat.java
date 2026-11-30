@@ -1,5 +1,14 @@
 package Week14Assignment;
-
+/**
+ * File Name: Cat.java
+ * Author: @author Crispina Muriel
+ * Course: COMPB11 - 73478
+ * Date: November 29, 2026
+ * Description: Java program named Cat.java that defines the
+ * Cat class, extends the Mammal class, and implements inherited
+ * abstract methods.
+ *
+ */
 public class Cat extends Mammal{
 
 	public Cat(String name, int age, int weight, String status, String petName, String color) {
