@@ -1,4 +1,14 @@
 package Week14Assignment;
+/**
+ * File Name: Turtle.java
+ * Author: @author Crispina Muriel
+ * Course: COMPB11 - 73478
+ * Date: November 29, 2026
+ * Description: Java program named Turtle.java that defines the
+ * Turtle class, extends the Reptile class, and implements inherited
+ * abstract methods.
+ * This class also initializes and manages the turtle's information.
+ */
 
 public class Turtle extends Reptile{
 
