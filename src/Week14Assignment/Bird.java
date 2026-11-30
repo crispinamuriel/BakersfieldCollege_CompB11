@@ -1,6 +1,6 @@
 package Week14Assignment;
 
-public abstract class Bird {
+public abstract class Bird extends Animal {
 
 	public abstract void run();
 	public abstract void fly();
