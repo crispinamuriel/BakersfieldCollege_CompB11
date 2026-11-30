@@ -1,7 +1,16 @@
 package Week14Assignment;
 
 public class Dog extends Mammal{
-
+	/**
+	 * File Name: Dog.java
+	 * Author: @author Crispina Muriel
+	 * Course: COMPB11 - 73478
+	 * Date: November 29, 2026
+	 * Description: Java program named Dog.java that defines the
+	 * Dog class, extends the Mammal class, and implements inherited
+	 * abstract methods to demonstrate behaviors specific to dogs.
+	 * This class also initializes and manages the dog's information.
+	 */
 	public Dog(String name, int age, int weight, String status, String petName, String color) {
 		this.name = name; 
 		this.age = age;
@@ -67,6 +76,3 @@ public class Dog extends Mammal{
 	}
 
 }
-/* These bottom level classes, such as Dog, will have to implement the methods (overriding
-the methods) and maybe adding new methods, such as plyFetch(), bark(), and maybe
-some instance variables.*/
