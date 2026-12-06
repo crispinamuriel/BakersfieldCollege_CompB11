@@ -1,4 +1,5 @@
 package Showcase;
+import java.util.ArrayList;
 /**
  * File Name: Business.java
  * Author: @author Crispina Muriel
@@ -15,6 +16,8 @@ public abstract class Business {
 	private String name;
 	private String Location;
 	private boolean acceptsEBT;
+	
+	private static ArrayList<Business> ebtBusinesses = new ArrayList<>();
 
 	public Business() {
 
