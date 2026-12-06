@@ -10,7 +10,7 @@ package Showcase;
  * Defines fields and methods specific to department stores.
  *
  */
-public class DepartmentStore extends Business {
+public abstract class DepartmentStore extends Business {
 
 	public DepartmentStore() {
 		// TODO Auto-generated constructor stub
