@@ -12,8 +12,11 @@ package Showcase;
  */
 public abstract class DepartmentStore extends Business {
 
-	public DepartmentStore() {
+	public DepartmentStore(String name, String location, boolean acceptsEBT, boolean open) {
+		super(name, location, acceptsEBT, open);
 		// TODO Auto-generated constructor stub
 	}
+
+
 
 }
