@@ -13,7 +13,7 @@ import java.util.Scanner;
  */
 public class BusinessDemo {
 	private static final boolean TRUE = true;
-	private static final boolean FALSE = false;
+//	private static final boolean FALSE = false;
 	
 
 	public static void main(String[] args) {
@@ -45,7 +45,11 @@ public class BusinessDemo {
 			// user wants to display all businesses
 			
 			// user wants to exit
+			userChoice = 0;
+			
+
 		}
+		in.close();
 	}
 
 }
