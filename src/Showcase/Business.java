@@ -49,6 +49,11 @@ public abstract class Business {
 	public boolean getAcceptsEBT() {
 		return acceptsEBT;
 	}
+	// updates if business acceptsEBT
+	public void setAcceptEBT (boolean acceptsEBT) {
+		this.acceptsEBT = acceptsEBT;
+	}
+	
 	public boolean isOpen() {
 		return true;
 	}
