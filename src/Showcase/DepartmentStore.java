@@ -1,6 +1,6 @@
 package Showcase;
 
-public class DepartmentStore {
+public class DepartmentStore extends Business {
 
 	public DepartmentStore() {
 		// TODO Auto-generated constructor stub
