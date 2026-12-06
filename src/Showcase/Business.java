@@ -14,7 +14,7 @@ import java.util.ArrayList;
 public abstract class Business {
 	// instance variables
 	private String name;
-	private String Location;
+	private String location;
 	private boolean acceptsEBT;
 	
 	// static varaibles
@@ -23,9 +23,21 @@ public abstract class Business {
 	// constructor
 	public Business(String name, String location, boolean acceptsEBT) {
 		this.name = name;
-		this.Location = location;
+		this.location = location;
 		this.acceptsEBT = acceptsEBT;
 		
 	}
+	
+	// abstract methods
+	public abstract void open();
+	public abstract void close();
+	public abstract void sale();
 
+	// methods
+	public String getName() {
+		return name;
+	}
+	public String getLocation() {
+		return location;
+	}
 }
