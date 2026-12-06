@@ -1,9 +1,11 @@
 package Showcase;
 
-public class Shop extends Business {
+public abstract class Shop extends Business {
 
-	public Shop() {
+	public Shop(String name, String location, boolean acceptsEBT, boolean open) {
+		super(name, location, acceptsEBT, open);
 		// TODO Auto-generated constructor stub
 	}
 
+	
 }
