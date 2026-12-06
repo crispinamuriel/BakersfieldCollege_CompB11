@@ -66,5 +66,14 @@ public abstract class Business {
 			System.out.println(business.getName() + "added to list of EBT accepting businesses!");
 		}
 	}
+	// TODO search array for business if that business is same remove
+	public static void removeEBTBusiness(Business business) {
+		
+	}
+	
+	// @return a COPY of the EBT businesses ArrayList
+	public static ArrayList<Business> getEBTBusinesses() {
+		return new ArrayList<>(ebtBusinesses);
+	}
 	
 }
