@@ -7,13 +7,23 @@ package Showcase;
  * Date: December 6, 2026
  * Description: Java program named WarehouseClub.java that
  * Represents an abstract membership-based warehouse club.
- * Defines fields and methoods for membership and bulk product sales behaviors.
+ * Defines fields and methods for membership and bulk product sales behaviors.
  *
  */
 public abstract class WarehouseClub extends Business {
-
-	public WarehouseClub() {
-		// TODO Auto-generated constructor stub
+	/**
+	 * Constructs a WarehouseClub object
+	 * @param name - name of business
+	 * @param location - location of business
+	 * @param acceptsEBT - whether business accepts EBT
+	 * @param open - whether business is open
+	 */
+	public WarehouseClub(String name, String location, boolean acceptsEBT, boolean open) {
+		super(name, location, acceptsEBT, open);
 	}
+	
+	
+	
+	
 
 }
