@@ -16,15 +16,17 @@ public abstract class Business {
 	private String name;
 	private String location;
 	private boolean acceptsEBT;
+	private boolean open;
 	
 	// static varaibles
 	private static ArrayList<Business> ebtBusinesses = new ArrayList<>();
     
 	// constructor
-	public Business(String name, String location, boolean acceptsEBT) {
+	public Business(String name, String location, boolean acceptsEBT, boolean open) {
 		this.name = name;
 		this.location = location;
 		this.acceptsEBT = acceptsEBT;
+		this.open = open;
 		
 	}
 	
@@ -39,5 +41,14 @@ public abstract class Business {
 	}
 	public String getLocation() {
 		return location;
+	}
+	public void setLocation(String location) {
+		this.location = location;
+	}
+	public boolean isOpen() {
+		return true;
+	}
+	protected void setOpen(boolean open) {
+		this.open = open;
 	}
 }
