@@ -19,8 +19,10 @@ public abstract class Business {
 	
 	private static ArrayList<Business> ebtBusinesses = new ArrayList<>();
 
-	public Business() {
-
+	public Business(String name, String location, boolean acceptsEBT) {
+		this.name = name;
+		this.Location = location;
+		this.acceptsEBT = acceptsEBT;
 		
 	}
 
