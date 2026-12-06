@@ -73,6 +73,9 @@ public abstract class Business {
 	
 	// @return a COPY of the EBT businesses ArrayList
 	public static ArrayList<Business> getEBTBusinesses() {
+//		for (Business business : ebtBusinesses) {
+//		    System.out.println(business.getName());
+//		}
 		return new ArrayList<>(ebtBusinesses);
 	}
 	// @return size of EBT ArrayList
@@ -83,7 +86,7 @@ public abstract class Business {
 	public static void displayEBTBusinesses() {
 		System.out.println("-----All businesses that accept EBT-----");
 		for(Business business: ebtBusinesses) {
-			System.out.println(business.getName() + "-" + business.getLocation());
+			System.out.println(business.getName() + " - " + business.getLocation());
 		}
 	}
 	

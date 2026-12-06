@@ -18,10 +18,10 @@ public class BusinessDemo {
 		System.out.println("-----Businesses-----");
 		Costco costco1 = new Costco("Costco Wholesale", "3800 Rosedale Hwy", true, true);
 		Business.addEBTBusiness(costco1);
-		System.out.println(costco1.getName());
+		System.out.println("Name:" + costco1.getName());
 		// TODO fix this so that it prints out businesses
 		System.out.println(Business.getEBTBusinesses());
-
+		Business.displayEBTBusinesses();
 	}
 
 }
