@@ -23,6 +23,8 @@ public class BusinessDemo {
 //		System.out.println("Name:" + costco1.getName());
 		System.out.println(Business.getEBTBusinesses());
 		Business.displayEBTBusinesses();
+		// begin logic for scanner / user console menu
+		Scanner in = new Scanner(System.in);
 	}
 
 }
