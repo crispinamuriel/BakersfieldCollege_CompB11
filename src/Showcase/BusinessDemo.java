@@ -23,8 +23,30 @@ public class BusinessDemo {
 //		System.out.println("Name:" + costco1.getName());
 		System.out.println(Business.getEBTBusinesses());
 		Business.displayEBTBusinesses();
-		// begin logic for scanner / user console menu
+		
+		// begin logic for scanner AND user console menu
+		
+		int userChoice = 1;
 		Scanner in = new Scanner(System.in);
+		System.out.println();
+		
+		while (userChoice != 0) {
+			// menu
+			System.out.println("PRESS 1 to add a new business");
+			System.out.println("PRESS 2 to display all buissinesses accepting EBT as payment");
+			System.out.println("PRESS 0 to exit program");
+			System.out.println("Waiting for your command...");
+			
+			userChoice = in.nextInt();
+			in.nextLine();
+			
+			
+			// user wants to add a new business
+			
+			// user wants to display all businesses
+			
+			// user wants to exit
+		}
 	}
 
 }
