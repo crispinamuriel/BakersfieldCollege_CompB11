@@ -1,4 +1,5 @@
 package Showcase;
+import java.util.ArrayList;
 /**
  * File Name: BusinessDemo.java
  * Author: @author Crispina Muriel
@@ -14,9 +15,12 @@ public class BusinessDemo {
 
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
 		System.out.println("-----Businesses-----");
-		
+		Costco costco1 = new Costco("Costco Wholesale", "3800 Rosedale Hwy", true, true);
+		Business.addEBTBusiness(costco1);
+		System.out.println(costco1.getName());
+		// TODO fix this so that it prints out businesses
+		System.out.println(Business.getEBTBusinesses());
 
 	}
 
