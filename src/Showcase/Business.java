@@ -1,5 +1,14 @@
 package Showcase;
-
+/**
+ * File Name: Business.java
+ * Author: @author Crispina Muriel
+ * Course: COMPB11 - 73478
+ * Date: December 6, 2026
+ * Description: Java program named Business.java that
+ * represents an abstract business and defines common
+ * characteristics and behaviors for all business subclasses.
+ *
+ */
 public class Business {
 
 	public Business() {
