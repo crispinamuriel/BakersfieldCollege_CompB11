@@ -21,9 +21,7 @@ public abstract class WarehouseClub extends Business {
 	public WarehouseClub(String name, String location, boolean acceptsEBT, boolean open) {
 		super(name, location, acceptsEBT, open);
 	}
+	// sell a membership
+	public abstract void sellMembership(double membershipFee);
 	
-	
-	
-	
-
 }
