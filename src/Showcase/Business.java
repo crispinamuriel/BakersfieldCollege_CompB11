@@ -11,9 +11,14 @@ package Showcase;
  *
  */
 public abstract class Business {
+	
+	private String name;
+	private String Location;
+	private boolean acceptsEBT;
 
 	public Business() {
-		// TODO Auto-generated constructor stub
+
+		
 	}
 
 }
