@@ -75,5 +75,9 @@ public abstract class Business {
 	public static ArrayList<Business> getEBTBusinesses() {
 		return new ArrayList<>(ebtBusinesses);
 	}
+	// @return size of EBT ArrayList
+	public static int getEBTBussinessCount() {
+		return ebtBusinesses.size();
+	}
 	
 }
