@@ -79,5 +79,10 @@ public abstract class Business {
 	public static int getEBTBussinessCount() {
 		return ebtBusinesses.size();
 	}
+	// displays all businesses that accept EBT (SNAP/CalFresh food benefits)
+	public static void displayEBTBusinesses() {
+		System.out.println("-----All businesses that accept EBT-----");
+	}
+	
 	
 }
