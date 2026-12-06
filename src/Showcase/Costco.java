@@ -13,8 +13,32 @@ package Showcase;
  */
 public class Costco extends WarehouseClub{
 
-	public Costco() {
-		// TODO Auto-generated constructor stub
+	public Costco(String name, String location, boolean acceptsEBT, boolean open) {
+		super(name,location, acceptsEBT, open);
+	}
+
+	@Override
+	public void sellMembership(double membershipFee) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void open() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void close() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void sale() {
+		// TODO Auto-generated method stub
+		
 	}
 
 }
