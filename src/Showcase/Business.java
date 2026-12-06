@@ -63,7 +63,7 @@ public abstract class Business {
 	public static void addEBTBusiness(Business business) {
 		if(business.getAcceptsEBT()) {
 			ebtBusinesses.add(business);
-			System.out.println(business.getName() + "added to list of EBT accepting businesses!");
+			System.out.println(business.getName() + " added to list of EBT accepting businesses!");
 		}
 	}
 	// TODO search array for business if that business is same remove
