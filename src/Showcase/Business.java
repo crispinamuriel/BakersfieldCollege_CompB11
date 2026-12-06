@@ -53,11 +53,17 @@ public abstract class Business {
 	public void setAcceptEBT (boolean acceptsEBT) {
 		this.acceptsEBT = acceptsEBT;
 	}
-	
 	public boolean isOpen() {
 		return true;
 	}
 	protected void setOpen(boolean open) {
 		this.open = open;
 	}
+	// array method to add EBT accepting business to array above
+	public static void addEBTBusiness(Business business) {
+		if(business.getAcceptsEBT()) {
+			ebtBusinesses.add(business);
+		}
+	}
+	
 }
