@@ -12,13 +12,15 @@ import java.util.ArrayList;
  *
  */
 public abstract class Business {
-	
+	// instance variables
 	private String name;
 	private String Location;
 	private boolean acceptsEBT;
 	
+	// static varaibles
 	private static ArrayList<Business> ebtBusinesses = new ArrayList<>();
-
+    
+	// constructor
 	public Business(String name, String location, boolean acceptsEBT) {
 		this.name = name;
 		this.Location = location;
