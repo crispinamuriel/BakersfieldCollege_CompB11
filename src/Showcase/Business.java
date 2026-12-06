@@ -45,6 +45,10 @@ public abstract class Business {
 	public void setLocation(String location) {
 		this.location = location;
 	}
+
+	public boolean getAcceptsEBT() {
+		return acceptsEBT;
+	}
 	public boolean isOpen() {
 		return true;
 	}
