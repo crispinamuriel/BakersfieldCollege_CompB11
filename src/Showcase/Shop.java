@@ -25,6 +25,12 @@ public class Shop extends Business {
 		
 	}
 
+	@Override
+	public void sale(String item) {
+		// TODO Auto-generated method stub
+		
+	}
+
 	
 
 	
