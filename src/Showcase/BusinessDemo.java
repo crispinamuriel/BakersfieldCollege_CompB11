@@ -21,7 +21,7 @@ public class BusinessDemo {
 		Costco costco1 = new Costco("Costco Wholesale", "3800 Rosedale Hwy", TRUE, TRUE);
 		Business.addEBTBusiness(costco1);
 
-		Business.displayEBTBusinesses();
+		
 		
 		// begin logic for scanner AND user console menu
 		
@@ -43,11 +43,22 @@ public class BusinessDemo {
 			// user wants to add a new business
 			if(userChoice == 1) {
 				userChoice = 1;
+				System.out.println("Enter name of business:");
+				String name = in.next();
+				System.out.println("Enter location of business:");
+				String location = in.next();
+				System.out.println("Does " + name + " accept EBT as payment?");
+				boolean acceptsEBT = in.nextBoolean();
+				System.out.println("Is " + name + " currently open?");
+				boolean open = in.nextBoolean();
+				Business userBusiness = new Shop(name, location, acceptsEBT, open);
+				Business.addEBTBusiness(userBusiness);
 			}
 			
 			// user wants to display all businesses
 			if(userChoice == 2) {
 				userChoice = 2;
+				Business.displayEBTBusinesses();
 			}
 			// user wants to exit
 			if(userChoice == 1) {
