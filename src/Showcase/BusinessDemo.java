@@ -30,7 +30,11 @@ public class BusinessDemo {
 		// use scanner to read EBT businesses file
 		File inputFile = new File("ebt.txt");
 		Scanner inFile = new Scanner(inputFile);
-
+		
+		//process file inside of while
+		while(inFile.hasNextLine()) {
+			// grab the next line
+		}
 		
 		
 		// begin logic for scanner AND user console menu
