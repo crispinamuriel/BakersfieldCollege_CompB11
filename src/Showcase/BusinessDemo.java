@@ -50,8 +50,9 @@ public class BusinessDemo {
 			Business fileBisness = new Shop(name, location, acceptsEBT, open);
 			// add file data to our program so user can see list
 			Business.addEBTBusiness(fileBisness);
-			
 		}
+		
+		inFile.close();
 		
 		
 		// begin logic for scanner AND user console menu
