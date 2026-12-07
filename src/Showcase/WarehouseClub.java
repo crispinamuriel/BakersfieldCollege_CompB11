@@ -23,5 +23,6 @@ public abstract class WarehouseClub extends Business {
 	}
 	// sell a membership
 	public abstract void sellMembership(double membershipFee);
+	public abstract void sale(String item);
 	
 }

@@ -25,20 +25,19 @@ public class Costco extends WarehouseClub{
 
 	@Override
 	public void open() {
-		// TODO Auto-generated method stub
-		
+		setOpen(true);
+        System.out.println("Costco is now open!");
 	}
 
 	@Override
 	public void close() {
-		// TODO Auto-generated method stub
+        setOpen(false);
+        System.out.println("Costco is now closed. ☠");
 		
 	}
 
-	@Override
-	public void sale() {
-		// TODO Auto-generated method stub
-		
+	public void sale(String item) {
+		System.out.println("Costco is having a warehouse sale on" + item);
 	}
 
 }

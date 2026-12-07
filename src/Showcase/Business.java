@@ -33,7 +33,7 @@ public abstract class Business {
 	// abstract methods
 	public abstract void open();
 	public abstract void close();
-	public abstract void sale();
+	public abstract void sale(String item);
 
 	// methods
 	public String getName() {
