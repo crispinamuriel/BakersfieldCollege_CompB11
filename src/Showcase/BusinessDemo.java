@@ -46,6 +46,11 @@ public class BusinessDemo {
 			boolean acceptsEBT = Boolean.parseBoolean(businessData[2]);
 			boolean open = Boolean.parseBoolean(businessData[3]);
 			
+			//create Business with new data
+			Business fileBisness = new Shop(name, location, acceptsEBT, open);
+			// add file data to our program so user can see list
+			Business.addEBTBusiness(fileBisness);
+			
 		}
 		
 		
