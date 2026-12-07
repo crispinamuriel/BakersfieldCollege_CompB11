@@ -31,7 +31,7 @@ public class BusinessDemo {
 		
 		while (userChoice != 0) {
 			// menu
-			System.out.println("PRESS 1 to add a new business");
+			System.out.println("PRESS 1 to add a new EBT business");
 			System.out.println("PRESS 2 to display all buissinesses accepting EBT as payment");
 			System.out.println("PRESS 0 to exit program");
 			System.out.println("Waiting for your command...");
@@ -50,6 +50,12 @@ public class BusinessDemo {
 				
 				System.out.println("Does " + name + " accept EBT as payment? (enter true or false)");
 				boolean acceptsEBT = in.nextBoolean();
+				// for now, the program only accepts user-created businesses that accepts EBT as payment. 
+				if(!acceptsEBT) {
+					System.out.println("Error: users can only add new business that accepts EBT!");
+					break;
+				}
+				
 				System.out.println("Is " + name + " currently open? (enter true or false)");
 				boolean open = in.nextBoolean();
 				Business userBusiness = new Shop(name, location, acceptsEBT, open);
