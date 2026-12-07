@@ -41,11 +41,19 @@ public class BusinessDemo {
 			
 			
 			// user wants to add a new business
+			if(userChoice == 1) {
+				userChoice = 1;
+			}
 			
 			// user wants to display all businesses
-			
+			if(userChoice == 2) {
+				userChoice = 2;
+			}
 			// user wants to exit
-			userChoice = 0;
+			if(userChoice == 1) {
+				userChoice = 0;
+			}
+			
 			
 
 		}
