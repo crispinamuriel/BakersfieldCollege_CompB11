@@ -1,2 +1,10 @@
-Java programming is fun
-Files allow programs to save data 
+Costco Wholesale,100 Main Street,true,true
+Walmart Supercenter,137 Oak Avenue,true,true
+Target,174 Maple Drive,true,false
+ALDI,211 Park Avenue,true,true
+Trader Joe's,248 Elm Street,true,true
+Whole Foods Market,285 Cedar Road,true,true
+Safeway,322 Washington Street,true,false
+Kroger,359 Lincoln Avenue,true,true
+Albertsons,396 Pine Street,true,true
+FoodMaxx,433 Market Street,true,true
