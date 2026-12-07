@@ -44,24 +44,27 @@ public class BusinessDemo {
 			if(userChoice == 1) {
 				userChoice = 1;
 				System.out.println("Enter name of business:");
-				String name = in.next();
+				String name = in.nextLine();
 				System.out.println("Enter location of business:");
-				String location = in.next();
-				System.out.println("Does " + name + " accept EBT as payment?");
+				String location = in.nextLine();
+				
+				System.out.println("Does " + name + " accept EBT as payment? (enter true or false)");
 				boolean acceptsEBT = in.nextBoolean();
-				System.out.println("Is " + name + " currently open?");
+				System.out.println("Is " + name + " currently open? (enter true or false)");
 				boolean open = in.nextBoolean();
 				Business userBusiness = new Shop(name, location, acceptsEBT, open);
 				Business.addEBTBusiness(userBusiness);
+				System.out.println();
 			}
 			
 			// user wants to display all businesses
 			if(userChoice == 2) {
 				userChoice = 2;
 				Business.displayEBTBusinesses();
+				System.out.println();
 			}
 			// user wants to exit
-			if(userChoice == 1) {
+			if(userChoice == 0) {
 				userChoice = 0;
 			}
 			

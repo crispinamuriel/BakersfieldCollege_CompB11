@@ -54,7 +54,7 @@ public abstract class Business {
 		this.acceptsEBT = acceptsEBT;
 	}
 	public boolean isOpen() {
-		return true;
+		return this.open;
 	}
 	protected void setOpen(boolean open) {
 		this.open = open;
