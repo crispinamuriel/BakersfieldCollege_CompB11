@@ -1,5 +1,6 @@
 package Showcase;
 import java.util.Scanner;
+import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileWriter;
 import java.io.PrintWriter;
@@ -27,7 +28,8 @@ public class BusinessDemo {
 		Business.addEBTBusiness(costco1);
 		
 		// use scanner to read EBT businesses file
-		
+		File inputFile = new File("ebt.txt");
+		Scanner inFile = new Scanner(inputFile);
 
 		
 		
