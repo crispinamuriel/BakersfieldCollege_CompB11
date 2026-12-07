@@ -36,6 +36,9 @@ public class BusinessDemo {
 			// grab the next line
 			String line = inFile.nextLine();
 			System.out.println(line);
+			
+			// create array to hold each peice of business data
+			String[] businessData = line.split(",");
 		}
 		
 		
