@@ -37,8 +37,15 @@ public class BusinessDemo {
 			String line = inFile.nextLine();
 			System.out.println(line);
 			
-			// create array to hold each peice of business data
+			// create array to hold each piece of business data
 			String[] businessData = line.split(",");
+			
+			//save the data as variables
+			String name = businessData[0];
+			String location = businessData[1];
+			boolean acceptsEBT = Boolean.parseBoolean(businessData[2]);
+			boolean open = Boolean.parseBoolean(businessData[3]);
+			
 		}
 		
 		
