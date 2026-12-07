@@ -104,6 +104,7 @@ public class BusinessDemo {
 			// user wants to exit
 			if(userChoice == 0) {
 				userChoice = 0;
+				System.out.println("Exiting..");
 			}
 			
 			
