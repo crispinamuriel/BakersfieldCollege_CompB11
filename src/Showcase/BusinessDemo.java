@@ -35,6 +35,7 @@ public class BusinessDemo {
 		while(inFile.hasNextLine()) {
 			// grab the next line
 			String line = inFile.nextLine();
+			System.out.println(line);
 		}
 		
 		
