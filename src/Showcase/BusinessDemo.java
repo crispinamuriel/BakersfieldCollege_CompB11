@@ -1,5 +1,10 @@
 package Showcase;
 import java.util.Scanner;
+import java.io.FileNotFoundException;
+import java.io.FileWriter;
+import java.io.PrintWriter;
+import java.io.IOException;
+import java.util.InputMismatchException;
 /**
  * File Name: BusinessDemo.java
  * Author: @author Crispina Muriel
@@ -16,10 +21,13 @@ public class BusinessDemo {
 //	private static final boolean FALSE = false;
 	
 
-	public static void main(String[] args) {
+	public static void main(String[] args) throws FileNotFoundException{
 		System.out.println("-----Businesses-----");
 		Costco costco1 = new Costco("Costco Wholesale", "3800 Rosedale Hwy", TRUE, TRUE);
 		Business.addEBTBusiness(costco1);
+		
+		// use scanner to read EBT businesses file
+		
 
 		
 		
