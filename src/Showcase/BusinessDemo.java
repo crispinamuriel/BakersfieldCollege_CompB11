@@ -19,9 +19,15 @@ import java.util.InputMismatchException;
  */
 public class BusinessDemo {
 	private static final boolean TRUE = true;
-//	private static final boolean FALSE = false;
 	
-
+    /**
+     * main() runs the business management program, reads business data
+     * from a text file ebt.txt, and provides an interactive console menu
+     * for adding and displaying businesses that accept EBT.
+     *
+     * @param args - array of arguments passed to the program
+     * @throws FileNotFoundException if the ebt.txt file cannot be found
+     */
 	public static void main(String[] args) throws FileNotFoundException{
 		System.out.println("-----Businesses-----");
 		Costco costco1 = new Costco("Costco Wholesale", "3800 Rosedale Hwy", TRUE, TRUE);
